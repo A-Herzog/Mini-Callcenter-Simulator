@@ -62,6 +62,7 @@ import parser.symbols.CalcSymbolPreOperatorCosh;
 import parser.symbols.CalcSymbolPreOperatorCot;
 import parser.symbols.CalcSymbolPreOperatorCoth;
 import parser.symbols.CalcSymbolPreOperatorCsch;
+import parser.symbols.CalcSymbolPreOperatorDigamma;
 import parser.symbols.CalcSymbolPreOperatorErlangC;
 import parser.symbols.CalcSymbolPreOperatorExp;
 import parser.symbols.CalcSymbolPreOperatorFactorial;
@@ -71,6 +72,7 @@ import parser.symbols.CalcSymbolPreOperatorGamma;
 import parser.symbols.CalcSymbolPreOperatorGammaP;
 import parser.symbols.CalcSymbolPreOperatorGammaQ;
 import parser.symbols.CalcSymbolPreOperatorGcd;
+import parser.symbols.CalcSymbolPreOperatorHarmonic;
 import parser.symbols.CalcSymbolPreOperatorIf;
 import parser.symbols.CalcSymbolPreOperatorIfEven;
 import parser.symbols.CalcSymbolPreOperatorIfNegative;
@@ -458,6 +460,7 @@ public class CalcSymbolList {
 			addSymbol(new CalcSymbolPreOperatorGamma());
 			addSymbol(new CalcSymbolPreOperatorGammaP());
 			addSymbol(new CalcSymbolPreOperatorGammaQ());
+			addSymbol(new CalcSymbolPreOperatorDigamma());
 			addSymbol(new CalcSymbolPreOperatorZeta());
 			addSymbol(new CalcSymbolPreOperatorInverse());
 			addSymbol(new CalcSymbolPreOperatorAbs());
@@ -506,6 +509,7 @@ public class CalcSymbolList {
 			addSymbol(new CalcSymbolPreOperatorLogicEquals());
 			addSymbol(new CalcSymbolPreOperatorGcd());
 			addSymbol(new CalcSymbolPreOperatorLcm());
+			addSymbol(new CalcSymbolPreOperatorHarmonic());
 
 			addSymbol(new CalcSymbolMiddleOperatorPlus());
 			addSymbol(new CalcSymbolMiddleOperatorMinus());
